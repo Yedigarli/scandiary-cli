@@ -73,13 +73,14 @@ Page content in the prompt is treated as untrusted data. It is flattened, shorte
 
 The check runs on your machine. This tool sends no telemetry and has no analytics. Your browser opens the pages you asked it to check, along with whatever those pages load, as in a normal visit.
 
-## Weekly checks and client sites
+## Checks for live and client sites
 
-A one-off scan tells you where you stand today. [Scandiary](https://scandiary.com) runs the check from the cloud every Monday, keeps a dated history of what changed, and emails only when something moves:
+This tool runs once, on your machine. [Scandiary](https://scandiary.com) runs the same kind of check from the cloud:
 
-- **Free:** 25 pages every Monday, no account or card needed
-- **Full Report ($29 once):** 100 pages, full CSS selectors, a Cursor/Claude fix prompt file, and 30 days of Monday re-checks
-- **Studio ($39/month):** up to 10 client sites (100 pages each) in one weekly email
+- **Free snapshot:** up to 3 pages, once, with [no account and no email](https://scandiary.com/check)
+- **Fix Pack ($49 once, up to 5 sites):** up to 100 pages per site, every issue type with CSS selectors, a Cursor/Claude fix prompt file, and Monday re-checks for 30 days. No subscription, it stops by itself.
+
+What automated checks found on 36 real online shops: [the study](https://scandiary.com/research).
 
 ## License
 

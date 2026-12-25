@@ -6,12 +6,12 @@
     "url": "https://github.com/Yedigarli/scandiary-cli",
     "source": "github"
   },
-  "version": "0.2.1",
+  "version": "0.2.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "scandiary",
-      "version": "0.2.1",
+      "version": "0.2.3",
       "runtimeArguments": [],
       "packageArguments": [
         {
